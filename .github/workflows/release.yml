@@ -9,7 +9,7 @@ jobs:
     name: New release
     runs-on: ubuntu-latest
     # Only release tags can use this environment, so a workflow on any other ref can't read the SVN login.
-    environment: live
+    environment: nx1
     
     steps:
       - name: Checkout code
